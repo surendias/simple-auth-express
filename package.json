@@ -1,0 +1,25 @@
+{
+  "name": "simple-auth-express",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["express", "auth", "jwt", "authentication", "middleware"],
+  "author": "Suren Dias",
+  "license": "MIT",
+  "description": "Simple username/password authentication for Express apps using JWT",
+  "devDependencies": {
+    "dotenv": "^17.2.1"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/surendias/simple-auth-express"
+  },
+  "files": ["src"]
+}
